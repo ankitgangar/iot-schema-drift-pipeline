@@ -1,0 +1,465 @@
+2026-12-12 01:25:37,763 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-12 01:25:39,761 ERROR Pipeline or database error; stopping without committing pending offsets
+Traceback (most recent call last):
+  File "F:\Ankit\New folder\iot-data-pipeline\consumer.py", line 70, in main
+    consumer = KafkaConsumer('sensor-data', bootstrap_servers='localhost:9092',
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Ankit\New folder\iot-data-pipeline\.venv\Lib\site-packages\kafka\consumer\group.py", line 387, in __init__
+    self._client = self.config['kafka_client'](metrics=self._metrics, **self.config)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "F:\Ankit\New folder\iot-data-pipeline\.venv\Lib\site-packages\kafka\client_async.py", line 262, in __init__
+    self.config['api_version'] = self.check_version()
+                                 ^^^^^^^^^^^^^^^^^^^^
+  File "F:\Ankit\New folder\iot-data-pipeline\.venv\Lib\site-packages\kafka\client_async.py", line 1074, in check_version
+    raise Errors.NoBrokersAvailable()
+kafka.errors.NoBrokersAvailable: NoBrokersAvailable
+2026-12-12 01:31:27,723 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:31:27,733 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:31:27,734 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:31:27,734 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:31:27,741 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+2026-12-12 01:35:44,228 INFO Stopping consumer; uncommitted records can be replayed.
+2026-12-12 01:35:44,228 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:35:44,228 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. 
+2026-12-12 01:37:35,907 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:37:35,912 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:37:35,912 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:37:35,913 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:37:35,918 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:37:35,919 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:37:35,919 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:37:36,139 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,146 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,150 INFO Starting new heartbeat thread
+2026-12-12 01:37:36,152 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:37:36,152 INFO Failed to join group sensor-pipeline: NodeNotReadyError: coordinator-1
+2026-12-12 01:37:36,153 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:37:36,155 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:37:36,257 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,270 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,270 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,270 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,375 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,376 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,376 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,378 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,379 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,379 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,415 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,416 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,417 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,420 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,420 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,421 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,528 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,528 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,528 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,531 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,532 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,532 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,636 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,637 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,637 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,639 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,640 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,640 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,743 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,743 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,743 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,745 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:37:36,745 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:37:36,745 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:37:36,849 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:37:36,849 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:37:36,849 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,864 INFO Received member id kafka-python-2.2.15-e8b50185-7843-4606-b535-f09fee603c88 for group sensor-pipeline; will retry join-group
+2026-12-12 01:37:36,864 INFO Failed to join group sensor-pipeline: [Error 79] MemberIdRequiredError
+2026-12-12 01:37:36,865 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:37:36,883 INFO Successfully joined group sensor-pipeline <Generation 1 (member_id: kafka-python-2.2.15-e8b50185-7843-4606-b535-f09fee603c88, protocol: range)>
+2026-12-12 01:37:36,883 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:37:36,918 INFO Updated partition assignment: [TopicPartition(topic='sensor-data', partition=0)]
+2026-12-12 01:37:36,918 INFO Setting newly assigned partitions {TopicPartition(topic='sensor-data', partition=0)} for group sensor-pipeline
+2026-12-12 01:37:36,938 INFO Resetting offset for partition TopicPartition(topic='sensor-data', partition=0) to offset 0.
+2026-12-12 01:37:53,874 INFO Stored 2 records
+2026-12-12 01:37:57,907 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:37:58,973 INFO Stored 4 records
+2026-12-12 01:38:04,463 INFO Stored 3 records
+2026-12-12 01:38:07,927 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:38:09,975 INFO Stored 3 records
+2026-12-12 01:38:15,497 INFO Stored 2 records
+2026-12-12 01:38:17,948 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:38:20,998 INFO Stored 3 records
+2026-12-12 01:38:26,510 INFO Stored 3 records
+2026-12-12 01:38:27,985 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:38:32,043 INFO Stored 3 records
+2026-12-12 01:38:37,556 INFO Stored 2 records
+2026-12-12 01:38:38,007 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:38:43,060 INFO Stored 3 records
+2026-12-12 01:38:48,026 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:38:48,578 INFO Stored 3 records
+2026-12-12 01:38:54,089 INFO Stored 3 records
+2026-12-12 01:38:58,045 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:38:59,601 INFO Stored 2 records
+2026-12-12 01:39:05,112 INFO Stored 3 records
+2026-12-12 01:39:08,065 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:39:10,613 INFO Stored 3 records
+2026-12-12 01:39:16,128 INFO Stored 2 records
+2026-12-12 01:39:38,212 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:39:38,216 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:39:38,217 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:39:38,217 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:39:38,220 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:39:38,221 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:39:38,221 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:39:38,324 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:39:38,325 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:39:38,325 INFO Starting new heartbeat thread
+2026-12-12 01:39:38,325 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:39:38,325 INFO Failed to join group sensor-pipeline: NodeNotReadyError: coordinator-1
+2026-12-12 01:39:38,326 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:39:38,327 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:39:38,427 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:39:38,430 INFO Received member id kafka-python-2.2.15-0040811a-2078-4848-aefb-1ec13e7ecc23 for group sensor-pipeline; will retry join-group
+2026-12-12 01:39:38,430 INFO Failed to join group sensor-pipeline: [Error 79] MemberIdRequiredError
+2026-12-12 01:39:38,430 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:39:38,433 INFO Successfully joined group sensor-pipeline <Generation 3 (member_id: kafka-python-2.2.15-0040811a-2078-4848-aefb-1ec13e7ecc23, protocol: range)>
+2026-12-12 01:39:38,433 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:39:38,436 INFO Updated partition assignment: [TopicPartition(topic='sensor-data', partition=0)]
+2026-12-12 01:39:38,437 INFO Setting newly assigned partitions {TopicPartition(topic='sensor-data', partition=0)} for group sensor-pipeline
+2026-12-12 01:40:36,693 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:40:36,699 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:40:36,699 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:40:36,700 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:40:36,723 ERROR Topic sensor-data not found in cluster metadata
+2026-12-12 01:40:36,724 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:40:36,724 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:40:36,725 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:40:36,936 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:36,937 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:36,937 INFO Starting new heartbeat thread
+2026-12-12 01:40:36,937 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:40:36,938 INFO Failed to join group sensor-pipeline: NodeNotReadyError: coordinator-1
+2026-12-12 01:40:36,938 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:40:36,938 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:40:37,039 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,045 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:40:37,045 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:40:37,045 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:40:37,147 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:37,149 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:37,149 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,152 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:40:37,152 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:40:37,152 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:40:37,202 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:37,202 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:37,202 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,205 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:40:37,205 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:40:37,205 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:40:37,310 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:37,310 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:37,311 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,314 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:40:37,314 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:40:37,314 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:40:37,418 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:37,418 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:37,418 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,420 WARNING Marking the coordinator dead (node coordinator-1) for group sensor-pipeline: [Error 16] NotCoordinatorError.
+2026-12-12 01:40:37,420 INFO Attempt to join group sensor-pipeline failed due to obsolete coordinator information: NotCoordinatorError
+2026-12-12 01:40:37,420 INFO Failed to join group sensor-pipeline: [Error 16] NotCoordinatorError
+2026-12-12 01:40:37,524 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:40:37,524 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:40:37,525 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,537 INFO Received member id kafka-python-2.2.15-a0c99a58-7926-4192-927a-117e7121f1f0 for group sensor-pipeline; will retry join-group
+2026-12-12 01:40:37,537 INFO Failed to join group sensor-pipeline: [Error 79] MemberIdRequiredError
+2026-12-12 01:40:37,538 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,557 INFO Successfully joined group sensor-pipeline <Generation 1 (member_id: kafka-python-2.2.15-a0c99a58-7926-4192-927a-117e7121f1f0, protocol: range)>
+2026-12-12 01:40:37,558 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:40:37,558 WARNING No partition metadata for topic sensor-data
+2026-12-12 01:40:37,588 INFO Updated partition assignment: []
+2026-12-12 01:40:37,588 INFO Setting newly assigned partitions set() for group sensor-pipeline
+2026-12-12 01:40:37,710 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:40:37,710 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:40:37,715 INFO Successfully joined group sensor-pipeline <Generation 2 (member_id: kafka-python-2.2.15-a0c99a58-7926-4192-927a-117e7121f1f0, protocol: range)>
+2026-12-12 01:40:37,715 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:40:37,719 INFO Updated partition assignment: [TopicPartition(topic='sensor-data', partition=0)]
+2026-12-12 01:40:37,719 INFO Setting newly assigned partitions {TopicPartition(topic='sensor-data', partition=0)} for group sensor-pipeline
+2026-12-12 01:40:37,739 INFO Resetting offset for partition TopicPartition(topic='sensor-data', partition=0) to offset 0.
+2026-12-12 01:41:28,155 INFO Stored 3 records
+2026-12-12 01:41:32,779 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:41:33,313 INFO Stored 3 records
+2026-12-12 01:41:38,831 INFO Stored 3 records
+2026-12-12 01:41:42,800 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:41:44,358 INFO Stored 2 records
+2026-12-12 01:41:49,852 INFO Stored 3 records
+2026-12-12 01:41:52,820 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:41:55,370 INFO Stored 3 records
+2026-12-12 01:42:00,882 INFO Stored 3 records
+2026-12-12 01:42:02,846 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:42:06,411 INFO Stored 2 records
+2026-12-12 01:42:11,915 INFO Stored 3 records
+2026-12-12 01:42:12,865 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:42:17,417 INFO Stored 3 records
+2026-12-12 01:42:22,886 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:42:22,926 INFO Stored 3 records
+2026-12-12 01:42:28,437 INFO Stored 2 records
+2026-12-12 01:42:32,907 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:42:33,962 INFO Stored 3 records
+2026-12-12 01:42:39,473 INFO Stored 3 records
+2026-12-12 01:42:42,927 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:42:44,961 INFO Stored 3 records
+2026-12-12 01:42:50,486 INFO Stored 2 records
+2026-12-12 01:42:52,946 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:42:55,997 INFO Stored 3 records
+2026-12-12 01:43:01,508 INFO Stored 3 records
+2026-12-12 01:43:02,966 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:07,014 INFO Stored 3 records
+2026-12-12 01:43:07,361 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:08,977 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:09,365 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:10,981 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:11,369 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:11,409 INFO Stored 5 records
+2026-12-12 01:43:12,984 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:13,373 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:43:14,988 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:15,377 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:43:16,914 INFO Stored 4 records
+2026-12-12 01:43:16,992 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:17,381 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:18,996 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:43:19,384 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:20,999 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:43:21,041 INFO Stored 5 records
+2026-12-12 01:43:21,388 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:23,003 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:23,392 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:25,008 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:25,396 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:25,436 INFO Stored 5 records
+2026-12-12 01:43:27,012 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:27,399 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:29,015 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:43:29,403 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:30,948 INFO Stored 4 records
+2026-12-12 01:43:31,020 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:43:31,407 WARNING Schema drift: version 1 -> 3
+2026-12-12 01:43:33,023 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:33,411 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:43:35,027 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:35,078 INFO Stored 5 records
+2026-12-12 01:43:35,415 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:43:37,030 WARNING Schema drift: version 3 -> 2
+2026-12-12 01:43:37,418 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:39,035 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:39,422 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:39,466 INFO Stored 5 records
+2026-12-12 01:43:41,038 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:41,425 WARNING Schema drift: version 2 -> 1
+2026-12-12 01:43:44,971 INFO Stored 3 records
+2026-12-12 01:43:47,436 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:43:50,490 INFO Stored 3 records
+2026-12-12 01:43:56,000 INFO Stored 3 records
+2026-12-12 01:43:57,455 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:44:01,513 INFO Stored 3 records
+2026-12-12 01:44:07,024 INFO Stored 2 records
+2026-12-12 01:44:07,473 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:44:12,536 INFO Stored 3 records
+2026-12-12 01:44:17,492 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:44:18,037 INFO Stored 3 records
+2026-12-12 01:44:23,548 INFO Stored 3 records
+2026-12-12 01:44:27,510 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:44:29,060 INFO Stored 2 records
+2026-12-12 01:44:34,570 INFO Stored 3 records
+2026-12-12 01:44:37,530 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:44:40,082 INFO Stored 3 records
+2026-12-12 01:44:45,594 INFO Stored 3 records
+2026-12-12 01:44:47,548 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:44:51,106 INFO Stored 2 records
+2026-12-12 01:44:56,626 INFO Stored 1 records
+2026-12-12 01:45:34,303 INFO Stopping consumer; uncommitted records can be replayed.
+2026-12-12 01:45:34,303 INFO Stopping heartbeat thread
+2026-12-12 01:45:34,303 INFO Leaving consumer group (sensor-pipeline).
+2026-12-12 01:45:34,312 INFO LeaveGroup request for group sensor-pipeline returned successfully
+2026-12-12 01:45:34,312 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:45:34,313 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:47:12,880 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:47:12,884 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:47:12,885 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:47:12,885 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:47:12,888 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:47:12,889 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:47:12,889 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:47:12,992 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:47:12,993 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:47:12,993 INFO Starting new heartbeat thread
+2026-12-12 01:47:12,993 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:47:12,994 INFO Failed to join group sensor-pipeline: NodeNotReadyError: coordinator-1
+2026-12-12 01:47:12,994 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:47:12,995 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:47:13,096 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:47:13,098 INFO Received member id kafka-python-2.2.15-4f153492-dd65-46bc-87ae-05e9c0fd4ae4 for group sensor-pipeline; will retry join-group
+2026-12-12 01:47:13,098 INFO Failed to join group sensor-pipeline: [Error 79] MemberIdRequiredError
+2026-12-12 01:47:13,099 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:47:13,102 INFO Successfully joined group sensor-pipeline <Generation 4 (member_id: kafka-python-2.2.15-4f153492-dd65-46bc-87ae-05e9c0fd4ae4, protocol: range)>
+2026-12-12 01:47:13,102 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:47:13,105 INFO Updated partition assignment: [TopicPartition(topic='sensor-data', partition=0)]
+2026-12-12 01:47:13,105 INFO Setting newly assigned partitions {TopicPartition(topic='sensor-data', partition=0)} for group sensor-pipeline
+2026-12-12 01:47:43,327 WARNING Invalid data / quality failure: temperature outside range -50 to 100
+2026-12-12 01:47:50,128 WARNING Invalid data / quality failure: humidity outside range 0 to 100
+2026-12-12 01:47:54,343 WARNING Invalid data / quality failure: Unknown schema version
+2026-12-12 01:48:14,483 INFO Stopping consumer; uncommitted records can be replayed.
+2026-12-12 01:48:14,483 INFO Stopping heartbeat thread
+2026-12-12 01:48:14,483 INFO Leaving consumer group (sensor-pipeline).
+2026-12-12 01:48:14,488 INFO LeaveGroup request for group sensor-pipeline returned successfully
+2026-12-12 01:48:14,488 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:48:14,488 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:54:47,927 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:54:47,930 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6
+2026-12-12 01:54:47,931 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:54:47,932 INFO Updating subscribed topics to: ('sensor-data',)
+2026-12-12 01:54:47,934 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:54:47,935 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:54:47,935 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=bootstrap-0 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. 
+2026-12-12 01:54:48,038 INFO Coordinator for group/sensor-pipeline is BrokerMetadata(nodeId='coordinator-1', host='127.0.0.1', port=9092, rack=None)
+2026-12-12 01:54:48,038 INFO Discovered coordinator coordinator-1 for group sensor-pipeline
+2026-12-12 01:54:48,038 INFO Starting new heartbeat thread
+2026-12-12 01:54:48,038 INFO Revoking previously assigned partitions set() for group sensor-pipeline
+2026-12-12 01:54:48,038 INFO Failed to join group sensor-pipeline: NodeNotReadyError: coordinator-1
+2026-12-12 01:54:48,038 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to 127.0.0.1:9092 [('127.0.0.1', 9092) IPv4]
+2026-12-12 01:54:48,040 INFO <BrokerConnection client_id=kafka-python-2.2.15, node_id=coordinator-1 host=127.0.0.1:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.
+2026-12-12 01:54:48,140 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:54:48,144 INFO Received member id kafka-python-2.2.15-3d33b358-cff1-43c2-b644-39ce0fe0d0a8 for group sensor-pipeline; will retry join-group
+2026-12-12 01:54:48,144 INFO Failed to join group sensor-pipeline: [Error 79] MemberIdRequiredError
+2026-12-12 01:54:48,144 INFO (Re-)joining group sensor-pipeline
+2026-12-12 01:54:48,146 INFO Successfully joined group sensor-pipeline <Generation 6 (member_id: kafka-python-2.2.15-3d33b358-cff1-43c2-b644-39ce0fe0d0a8, protocol: range)>
+2026-12-12 01:54:48,146 INFO Elected group leader -- performing partition assignments using range
+2026-12-12 01:54:48,150 INFO Updated partition assignment: [TopicPartition(topic='sensor-data', partition=0)]
+2026-12-12 01:54:48,150 INFO Setting newly assigned partitions {TopicPartition(topic='sensor-data', partition=0)} for group sensor-pipeline
+2026-12-12 01:55:29,343 INFO Stored 2 records
+2026-12-12 01:55:34,600 INFO Stored 3 records
+2026-12-12 01:55:36,049 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:55:40,099 INFO Stored 3 records
+2026-12-12 01:55:45,621 INFO Stored 2 records
+2026-12-12 01:55:46,067 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:55:51,122 INFO Stored 3 records
+2026-12-12 01:55:56,086 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:55:56,623 INFO Stored 3 records
+2026-12-12 01:56:02,145 INFO Stored 3 records
+2026-12-12 01:56:06,104 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:56:07,657 INFO Stored 2 records
+2026-12-12 01:56:13,168 INFO Stored 3 records
+2026-12-12 01:56:16,123 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:56:18,680 INFO Stored 3 records
+2026-12-12 01:56:24,180 INFO Stored 3 records
+2026-12-12 01:56:26,141 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:56:29,703 INFO Stored 2 records
+2026-12-12 01:56:35,191 INFO Stored 3 records
+2026-12-12 01:56:36,159 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:56:40,715 INFO Stored 3 records
+2026-12-12 01:56:46,177 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:56:46,226 INFO Stored 3 records
+2026-12-12 01:56:51,727 INFO Stored 2 records
+2026-12-12 01:56:56,195 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:56:57,250 INFO Stored 3 records
+2026-12-12 01:57:02,750 INFO Stored 3 records
+2026-12-12 01:57:06,213 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:57:08,250 INFO Stored 2 records
+2026-12-12 01:57:13,773 INFO Stored 3 records
+2026-12-12 01:57:16,231 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:57:19,284 INFO Stored 3 records
+2026-12-12 01:57:24,796 INFO Stored 3 records
+2026-12-12 01:57:26,249 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:57:30,307 INFO Stored 3 records
+2026-12-12 01:57:35,819 INFO Stored 2 records
+2026-12-12 01:57:36,268 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:57:41,319 INFO Stored 3 records
+2026-12-12 01:57:46,286 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:57:46,831 INFO Stored 3 records
+2026-12-12 01:57:52,342 INFO Stored 3 records
+2026-12-12 01:57:56,303 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:57:57,854 INFO Stored 2 records
+2026-12-12 01:58:03,365 INFO Stored 3 records
+2026-12-12 01:58:06,322 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:58:08,878 INFO Stored 3 records
+2026-12-12 01:58:14,378 INFO Stored 3 records
+2026-12-12 01:58:16,340 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:58:19,900 INFO Stored 2 records
+2026-12-12 01:58:25,400 INFO Stored 3 records
+2026-12-12 01:58:26,359 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:58:30,912 INFO Stored 3 records
+2026-12-12 01:58:36,376 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:58:36,423 INFO Stored 3 records
+2026-12-12 01:58:41,936 INFO Stored 2 records
+2026-12-12 01:58:46,395 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:58:47,446 INFO Stored 3 records
+2026-12-12 01:58:52,947 INFO Stored 3 records
+2026-12-12 01:58:56,412 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:58:58,458 INFO Stored 3 records
+2026-12-12 01:59:03,970 INFO Stored 2 records
+2026-12-12 01:59:06,429 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:59:09,482 INFO Stored 3 records
+2026-12-12 01:59:14,993 INFO Stored 3 records
+2026-12-12 01:59:16,446 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:59:20,493 INFO Stored 2 records
+2026-12-12 01:59:26,016 INFO Stored 3 records
+2026-12-12 01:59:26,464 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:59:31,516 INFO Stored 3 records
+2026-12-12 01:59:36,483 WARNING Schema drift: version 1 -> 2
+2026-12-12 01:59:37,039 INFO Stored 3 records
+2026-12-12 01:59:42,540 INFO Stored 3 records
+2026-12-12 01:59:46,501 WARNING Schema drift: version 2 -> 3
+2026-12-12 01:59:48,051 INFO Stored 2 records
+2026-12-12 01:59:53,564 INFO Stored 3 records
+2026-12-12 01:59:56,519 WARNING Schema drift: version 3 -> 1
+2026-12-12 01:59:59,075 INFO Stored 3 records
+2026-12-12 02:00:04,574 INFO Stored 3 records
+2026-12-12 02:00:06,537 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:00:10,087 INFO Stored 2 records
+2026-12-12 02:00:15,598 INFO Stored 3 records
+2026-12-12 02:00:16,554 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:00:21,121 INFO Stored 3 records
+2026-12-12 02:00:26,571 WARNING Schema drift: version 3 -> 1
+2026-12-12 02:00:26,610 INFO Stored 3 records
+2026-12-12 02:00:32,122 INFO Stored 2 records
+2026-12-12 02:00:36,587 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:00:37,634 INFO Stored 3 records
+2026-12-12 02:00:43,145 INFO Stored 3 records
+2026-12-12 02:00:46,604 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:00:48,672 INFO Stored 3 records
+2026-12-12 02:00:54,167 INFO Stored 2 records
+2026-12-12 02:00:56,622 WARNING Schema drift: version 3 -> 1
+2026-12-12 02:00:59,679 INFO Stored 3 records
+2026-12-12 02:01:05,191 INFO Stored 3 records
+2026-12-12 02:01:06,640 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:01:10,702 INFO Stored 3 records
+2026-12-12 02:01:16,213 INFO Stored 2 records
+2026-12-12 02:01:16,658 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:01:21,725 INFO Stored 3 records
+2026-12-12 02:01:26,675 WARNING Schema drift: version 3 -> 1
+2026-12-12 02:01:27,237 INFO Stored 3 records
+2026-12-12 02:01:32,737 INFO Stored 3 records
+2026-12-12 02:01:36,691 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:01:38,252 INFO Stored 2 records
+2026-12-12 02:01:43,760 INFO Stored 3 records
+2026-12-12 02:01:46,709 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:01:49,260 INFO Stored 3 records
+2026-12-12 02:01:54,771 INFO Stored 3 records
+2026-12-12 02:01:56,727 WARNING Schema drift: version 3 -> 1
+2026-12-12 02:02:00,284 INFO Stored 2 records
+2026-12-12 02:02:05,791 INFO Stored 3 records
+2026-12-12 02:02:06,745 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:02:11,305 INFO Stored 3 records
+2026-12-12 02:02:16,762 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:02:16,806 INFO Stored 3 records
+2026-12-12 02:02:22,330 INFO Stored 2 records
+2026-12-12 02:02:26,780 WARNING Schema drift: version 3 -> 1
+2026-12-12 02:02:27,840 INFO Stored 3 records
+2026-12-12 02:02:33,341 INFO Stored 3 records
+2026-12-12 02:02:36,798 WARNING Schema drift: version 1 -> 2
+2026-12-12 02:02:38,852 INFO Stored 3 records
+2026-12-12 02:02:44,350 INFO Stored 2 records
+2026-12-12 02:02:46,816 WARNING Schema drift: version 2 -> 3
+2026-12-12 02:02:49,877 INFO Stored 3 records
