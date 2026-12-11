@@ -1,3 +1,0 @@
-{"raw": "{\"device_id\":\"test_sensor\",\"temperature\":999,\"humidity\":60,\"timestamp\":\"2026-12-12T01:00:00Z\",\"schema_version\":1}", "error": "temperature outside range -50 to 100"}
-{"raw": "{\"device_id\":\"test_sensor\",\"temperature\":30,\"humidity\":150,\"timestamp\":\"2026-12-12T01:00:00Z\",\"schema_version\":1}", "error": "humidity outside range 0 to 100"}
-{"raw": "{\"device_id\":\"test_sensor\",\"temperature\":30,\"humidity\":60,\"timestamp\":\"2026-12-12T01:00:00Z\",\"schema_version\":99}", "error": "Unknown schema version"}
